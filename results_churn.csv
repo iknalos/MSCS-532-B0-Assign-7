@@ -1,0 +1,16 @@
+strategy,cycles,hit_probes,miss_probes
+chaining,0,1.238,1.497
+chaining,1,1.24,1.504
+chaining,2,1.241,1.504
+chaining,4,1.248,1.506
+chaining,8,1.247,1.505
+linear,0,1.52,2.535
+linear,1,2.014,7.372
+linear,2,2.2,17.652
+linear,4,2.356,72.571
+linear,8,2.35,1301.337
+double,0,1.372,2.029
+double,1,1.764,5.526
+double,2,1.893,14.755
+double,4,1.968,109.423
+double,8,1.958,2083.332
